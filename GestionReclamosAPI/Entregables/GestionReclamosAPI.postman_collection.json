@@ -1,0 +1,139 @@
+{
+  "info": {
+    "_postman_id": "f5181117-e35a-45a3-b534-72c4b98f9866",
+    "name": "GestionReclamosAPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "24443391"
+  },
+  "item": [
+    {
+      "name": "Categorias",
+      "item": [
+        {
+          "name": "Listar Categorias",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar categoria por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Estados",
+      "item": [
+        {
+          "name": "Listar Estados",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:58223/api/estados",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "58223",
+              "path": [
+                "api",
+                "estados"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar estado por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost:58223/api/estados/1",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "58223",
+              "path": [
+                "api",
+                "estados",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Reclamos",
+      "item": [
+        {
+          "name": "Listar reclamos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar reclamo por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar reclamo",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombreSolicitante\": \"Juan Perez\",\r\n  \"documento\": \"1234567\",\r\n  \"asunto\": \"Problemas con el servicio\",\r\n  \"categoriaId\": 1,\r\n  \"descripcion\": \"El servicio presenta inconvenientes\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://localhost:58223/api/reclamos",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "port": "58223",
+              "path": [
+                "api",
+                "reclamos"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

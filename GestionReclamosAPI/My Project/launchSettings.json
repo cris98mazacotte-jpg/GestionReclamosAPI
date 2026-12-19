@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "GestionReclamosAPI": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:58223;http://localhost:58224"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "profiles": {
-    "ConsultaProductosAPI": {
+    "GestionReclamosAPI": {
       "commandName": "Project",
       "launchBrowser": true,
       "launchUrl": "swagger",
